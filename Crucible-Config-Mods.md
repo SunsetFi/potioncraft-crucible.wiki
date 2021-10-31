@@ -46,6 +46,7 @@ Pay particular attention to the format this file takes.  Entries to the `ingredi
 
 #### `id` [optional]
 Specifies the internal name this ingredient will go by.  It can be used by other mods to reference your ingredient.
+If this is not specified, an id will be generated based on your ingredient's `name`.
 
 #### `name` [required]
 The name of your ingredient.  This is the name that is displayed to the user when using your ingredient.
