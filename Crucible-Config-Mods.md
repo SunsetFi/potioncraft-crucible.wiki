@@ -15,7 +15,7 @@ version: 1.0.0
 
 The features accessible from config mods depend on the modules installed to Crucible.  Currently, the following features are supported:
 
-- [Custom Ingredients](#custom_ingredients)
+- [Custom Ingredients](#custom-ingredients)
 
 ## Custom Ingredients
 
