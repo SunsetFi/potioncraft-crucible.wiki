@@ -44,10 +44,12 @@ Pay particular attention to the format this file takes.  Entries to the `ingredi
 
 ### Ingredient Properties
 
-#### `id` [required]
+#### `id`
+*required*
 Specifies the internal name this ingredient will go by.  It can be used by other mods to reference your ingredient.
 
-#### `name` [required]
+#### `name`
+*required*
 The name of your ingredient.  This is the name that is displayed to the user when using your ingredient.
 
 This can take two forms.
@@ -64,42 +66,42 @@ name:
   es: Mi ingrediente
 ```
 
-#### `description` [required]
+#### `description`
 A description of your ingredient.  This is displayed in the tooltip when inspecting the ingredient.
 
 This value can be translated similar to [name](#name).
 
-#### `inheritFrom` [optional]
+#### `inheritFrom`
 The ingredient id of a base game ingredient to copy from.  The ingredient will be cloned from the base game ingredient, meaning any option you do not specify will be copied from this ingredient.
 Note: Due to technical reasons, `ingredientListIcon` is unable to be copied.
 
 If left unspecified, "Waterbloom" will be used as the default.
 
-#### `inventoryImage` [optional]
+#### `inventoryImage`
 The image to display in the inventory for your ingredient.  This should be the name of a png file inside your mod folder.
 For best results, the image should be 120px square with a transparent background.  Larger or smaller images will not be scaled.
 
 If unspecified, the inventory image of the ingredient specified by `inheritFrom` is used.
 
-#### `recipeStepImage` [optional]
+#### `recipeStepImage`
 The image to be displayed when this ingredient is used in a saved recipe.  The image appears on the right hand side of the recipe book when viewing a recipe that uses this ingredient.
 For best results, this image should be around 70px square with a transparent background, the image should have a sepia filter, and the image content itself should be at most 35px square.
 
 If unspecified, the recipe step image of the ingredient specified by `inheritFrom` is used.
 
-#### `ingredientListIcon` [optional]
+#### `ingredientListIcon`
 The image to be used when this ingredient is being displayed in ingredient lists.  Such lists are the potion crafting panel in the cauldron room, the ingredients list in a saved recipe, and when viewing the tooltip of a brewed potion.
 For best results, this image should be trimmed so that the image is exactly as large as the image content, but with a 10% buffer of empty space above and below the image.
 
 If unspecified, the icon will be a red square.
 Note: For technical reasons, the icons of existing ingredients cannot be copied to new ingredients, so the icon of the ingredient specified by `inheritFrom` cannot be copied over.
 
-#### `price` [optional]
+#### `price`
 The base price of this ingredient.  Merchants will use this to calculate the sell and buy price of the ingredient.
 
 If unspecified, the price of the ingredient specified by `inheritFrom` is used.
 
-#### `path` [optional]
+#### `path`
 This property controls the path that the ingredient will apply to the player's potion when used.
 This property uses the [SVG Path](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths) format, and supports the `H/h` (horizontal line), `V/v` (vertical line), `L/l` (line), and `C/c` (cubic bezier curve) commands.
 Paths can be easily created visually using vector art programs like Inkscape or Adobe Illustrator, or web tools like [SvgPathEditor](https://yqnn.github.io/svg-path-editor/).  Keep in mind the limited command set though, as these tools occasionally try to use other unsupported commands.
@@ -119,17 +121,17 @@ path:
 ```
 The second form allows you to apply scale transformations to your path.  This can be useful if you are porting a path previously created for the Pantry custom ingredients mod, which used an upside-down coordinate system.  Setting `scaleY` to -1 will let these paths be used without modification.
 
-#### `grindStartPercent` [required]
+#### `grindStartPercent`
 This value specifies how much of the path is available by default, and how much must be unlocked by grinding the ingredient with the morter.
 The value must be larger than 0, and less than 1.  A value of 0.1 will make 10% of the path be available pre-ground, a value of 0.5 will make 50% of the path be available, and so on.
 
 Note that you cannot use 1 to make an ingredient that does not ever need to be ground, due to the way PotionCraft interprets ingredient paths.  You can instead use a value very close to 1, like `0.999`.
 
-#### `groundColor` [required]
+#### `groundColor`
 
 Specifies the color of the ground substance that appears when grinding this ingredient.
 
 This can be a color code in a `#rrggbb` hexadecimal format, or a map of `r`, `g` and `b` values between 0 and 1.
 
-#### `isTeleportationIngredient` [optional]
+#### `isTeleportationIngredient`
 This specifies whether the ingredient makes the potion perform a "teleport" effect, as seen on the crystal ingredients in the base game.
