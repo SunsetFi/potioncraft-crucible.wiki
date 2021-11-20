@@ -1,6 +1,6 @@
-Crucible Config Mods allow you to customize PotionCraft using text based configuration files.  These mods can easily be edited and shared, and do not require any coding experience to make.
+Crucible Package Mods allow you to customize PotionCraft using text based configuration files.  These mods can easily be edited and shared, and do not require any coding experience to make.
 
-To make a Crucible Config Mod, create a folder with your mod's name inside `PotionCraft/crucible/mods`.  This folder will contain all your art assets, as well as the `package.yml` file describing your mod's features.
+To make a Crucible Package Mod, create a folder with your mod's name inside `PotionCraft/crucible/mods`.  This folder will contain all your art assets, as well as the `package.yml` file describing your mod's features.
 
 ## Package.yml
 
@@ -28,10 +28,10 @@ ingredients:
   - id: my_ingredient
     name: My Ingredient
     description: This is my custom ingredient
-    inheritFrom: Witchshroom
+    ingredientBase: Witchshroom
     inventoryImage: my_ingredient_inventory.png
-    recipeStepImage: my_ingredient_recipe.png
-    iconImage: my_ingredient_icon.png
+    recipeImage: my_ingredient_recipe.png
+    ingredientListIcon: my_ingredient_icon.png
     price: 10
     path: "l 1,1"
     grindStartPercent: .5
@@ -44,27 +44,40 @@ Pay particular attention to the format this file takes.  Entries to the `ingredi
 
 ### Ingredient Properties
 
-#### `id` [optional]
+#### `id` [required]
 Specifies the internal name this ingredient will go by.  It can be used by other mods to reference your ingredient.
-If this is not specified, an id will be generated based on your ingredient's `name`.
 
 #### `name` [required]
 The name of your ingredient.  This is the name that is displayed to the user when using your ingredient.
 
+This can take two forms.
+
+By setting it to a text value, you can specify the name in all languages:
+```yaml
+name: My Ingredient
+```
+
+Or, you can set it to a map of names in different languages:
+```yaml
+name:
+  en: My Ingredient
+  es: Mi ingrediente
+```
 
 #### `description` [required]
 A description of your ingredient.  This is displayed in the tooltip when inspecting the ingredient.
 
+This value can be translated similar to [name](#name).
+
 #### `inheritFrom` [optional]
-The ingredient id of a base game ingredient to copy from.  This is needed because Crucible cannot yet create the unique game object used by PotionCraft when your ingredient is dragged around the game and ground in the morter.  Instead, your ingredient will make a clone of the object used by the specified ingredient.  For example, if set to "Waterbloom", your ingredient will appear as waterbloom flowers when dragged around and ground.
+The ingredient id of a base game ingredient to copy from.  The ingredient will be cloned from the base game ingredient, meaning any option you do not specify will be copied from this ingredient.
+Note: Due to technical reasons, `ingredientListIcon` is unable to be copied.
 
 If left unspecified, "Waterbloom" will be used as the default.
 
-Note: Support for making custom ingredient interactables is planned for a future release of Crucible.
-
 #### `inventoryImage` [optional]
 The image to display in the inventory for your ingredient.  This should be the name of a png file inside your mod folder.
-For best results, the image should be 120px square with a transparent background.
+For best results, the image should be 120px square with a transparent background.  Larger or smaller images will not be scaled.
 
 If unspecified, the inventory image of the ingredient specified by `inheritFrom` is used.
 
@@ -74,11 +87,12 @@ For best results, this image should be around 70px square with a transparent bac
 
 If unspecified, the recipe step image of the ingredient specified by `inheritFrom` is used.
 
-#### `iconImage` [optional]
+#### `ingredientListIcon` [optional]
 The image to be used when this ingredient is being displayed in ingredient lists.  Such lists are the potion crafting panel in the cauldron room, the ingredients list in a saved recipe, and when viewing the tooltip of a brewed potion.
 For best results, this image should be trimmed so that the image is exactly as large as the image content, but with a 10% buffer of empty space above and below the image.
 
-If unspecified, the icon of the ingredient specified by `inheritFrom` is used.
+If unspecified, the icon will be a red square.
+Note: For technical reasons, the icons of existing ingredients cannot be copied to new ingredients, so the icon of the ingredient specified by `inheritFrom` cannot be copied over.
 
 #### `price` [optional]
 The base price of this ingredient.  Merchants will use this to calculate the sell and buy price of the ingredient.
@@ -110,6 +124,12 @@ This value specifies how much of the path is available by default, and how much 
 The value must be larger than 0, and less than 1.  A value of 0.1 will make 10% of the path be available pre-ground, a value of 0.5 will make 50% of the path be available, and so on.
 
 Note that you cannot use 1 to make an ingredient that does not ever need to be ground, due to the way PotionCraft interprets ingredient paths.  You can instead use a value very close to 1, like `0.999`.
+
+#### `groundColor` [required]
+
+Specifies the color of the ground substance that appears when grinding this ingredient.
+
+This can be a color code in a `#rrggbb` hexadecimal format, or a map of `r`, `g` and `b` values between 0 and 1.
 
 #### `isTeleportationIngredient` [optional]
 This specifies whether the ingredient makes the potion perform a "teleport" effect, as seen on the crystal ingredients in the base game.
