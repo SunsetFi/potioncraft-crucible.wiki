@@ -15,10 +15,14 @@ author: Me
 version: 1.0.0
 ```
 
-The features accessible from config mods depend on the modules installed to Crucible.  Currently, the following features are supported:
+### Adding Features
+
+The features accessible from config mods depend on the modules installed to Crucible.  Crucible provides some base features, and other plugins can further extend the available options.
+
+Currently, Crucible provides the following features out of the box:
 
 - [Custom Ingredients](#custom-ingredients)
 
-## Custom Ingredients
+#### Custom Ingredients
 
 __For a full reference of ingredient options, see [Reference: Ingredients](Crucible-Package-Reference#ingredient-items)__
