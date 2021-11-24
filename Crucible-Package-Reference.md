@@ -39,7 +39,7 @@ The dependencies section can be used to indicate that your mod requires a BepInE
 The dependencies key takes an array of dependency objects, each specifying a dependency.
 ```yml
 dependencies:
- - bepInExGUID: "mod.guid"
+ - bepInExGUID: "net.RoboPhredDev.PotionCraft.Crucible.Ingredients"
 ```
 
 Currently, taking a dependency on another Crucible Package, and specifying required versions, is not supported.  These features will be added in the future.
