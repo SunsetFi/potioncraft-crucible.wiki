@@ -144,3 +144,5 @@ This can be a color code in a `#rrggbb` hexadecimal format, or a map of `r`, `g`
 
 ## `isTeleportationIngredient`
 This specifies whether the ingredient makes the potion perform a "teleport" effect, as seen on the crystal ingredients in the base game.
+
+Teleportation effect ingredients will follow the path automatically and without coming into contact with any bones along the path.
