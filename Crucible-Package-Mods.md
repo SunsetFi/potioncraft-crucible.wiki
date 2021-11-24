@@ -35,6 +35,33 @@ ingredients:
     price: 10
     path: "l 1,1"
     grindStartPercent: .5
+    stackItems:
+      - sprite: my_ingredient_item.png
+        collision: M 2,0 L 2,1 L 1,3 z
+        selfCollision:
+          data: M 2,0 L 2,1 L 1,3 z
+          scaleX: 0.5
+          scaleY: 0.5
+        grindsInto:
+          - sprite: my_ingredient_item_ground_2.png
+            collision:
+              data: M 2,0 L 2,1 L 1,3 z
+              scaleX: 0.75
+              scaleY: 0.75
+            selfCollision:
+              data: M 2,0 L 2,1 L 1,3 z
+              scaleX: 0.5
+              scaleY: 0.5
+          grindsInto:
+            - sprite: my_ingredient_item_ground_3.png
+              collision:
+                data: M 2,0 L 2,1 L 1,3 z
+                scaleX: 0.5
+                scaleY: 0.5
+              selfCollision:
+                data: M 2,0 L 2,1 L 1,3 z
+                scaleX: 0.25
+                scaleY: 0.25
     isTeleportationIngredient: false
   - id: my_second_ingredient
     ...
