@@ -34,6 +34,16 @@ For changes that make the mod incompatible with previous versions (such as remov
 
 # Dependencies
 
+The dependencies section can be used to indicate that your mod requires a BepInEx plugin to function.
+
+The dependencies key takes an array of dependency objects, each specifying a dependency.
+```yml
+dependencies:
+ - bepInExGUID: "mod.guid"
+```
+
+Currently, taking a dependency on another Crucible Package, and specifying required versions, is not supported.  These features will be added in the future.
+
 # Ingredients
 __Supplied by plugin: `net.RoboPhredDev.PotionCraft.Crucible.Ingredients`__
 
