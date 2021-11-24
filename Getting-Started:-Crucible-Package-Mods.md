@@ -19,4 +19,4 @@ The features accessible from config mods depend on the modules installed to Cruc
 
 ## Custom Ingredients
 
-__For a full reference of ingredient options, see [Reference: Ingredients](Crucible-Package-Reference#ingredient_items)
+__For a full reference of ingredient options, see [Reference: Ingredients](Crucible-Package-Reference#ingredient-items)
