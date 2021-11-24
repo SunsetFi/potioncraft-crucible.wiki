@@ -23,6 +23,6 @@ Currently, Crucible provides the following features out of the box:
 
 - [Custom Ingredients](#custom-ingredients)
 
-#### Custom Ingredients
+### Custom Ingredients
 
 __For a full reference of ingredient options, see [Reference: Ingredients](Crucible-Package-Reference#ingredient-items)__
