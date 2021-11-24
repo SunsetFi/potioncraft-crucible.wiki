@@ -86,15 +86,12 @@ Note: Due to technical reasons, `ingredientListIcon` is unable to be copied.
 
 Note that this is an ingredient id, not a name.  The internal name of the ingredient must be used, which is often not the same as the name the user sees during normal gameplay.
 
-For depending on other Crucible-added ingredients, this will be `<mod_id>.<ingredient_id>`.
-
-The following ingredients ids are currently provided by PotionCraft:
+For base game ingredients, the following ids are available:
 ```
 BloodRuby
 BloodyRoot
 CliffFungus
 Crystal
-Default
 DryadMushroom
 EarthCrystal
 Firebell
@@ -121,6 +118,8 @@ Wierdshroom
 Windbloom
 WitchMushroom
 ```
+
+For Crucible-added ingredients, this the id will be `<mod_id>.<ingredient_id>`.
 
 If left unspecified, "Waterbloom" will be used as the default.
 
