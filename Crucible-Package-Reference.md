@@ -1,4 +1,4 @@
-Crucible packages use the [Yaml Specification](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html).
+Crucible packages use the [Yaml Specification](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html).  You can use [YAMLLint](http://www.yamllint.com/) to validate your yaml files.
 
 This page lists all available package options provided by Crucible on a default installation.  Additional mods or plugins can add additional features.
 
