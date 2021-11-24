@@ -84,6 +84,44 @@ This value can be translated similar to [name](#name).
 The ingredient id of a base game ingredient to copy from.  The ingredient will be cloned from the base game ingredient, meaning any option you do not specify will be copied from this ingredient.
 Note: Due to technical reasons, `ingredientListIcon` is unable to be copied.
 
+Note that this is an ingredient id, not a name.  The internal name of the ingredient must be used, which is often not the same as the name the user sees during normal gameplay.
+
+For depending on other Crucible-added ingredients, this will be `<mod_id>.<ingredient_id>`.
+
+The following ingredients ids are currently provided by PotionCraft:
+```
+BloodRuby
+BloodyRoot
+CliffFungus
+Crystal
+Default
+DryadMushroom
+EarthCrystal
+Firebell
+FireCitrine
+FrostSapphire
+GoblinMushroom
+Goldthorn
+GraveTruffle
+GreenMushroom
+GreyChanterelle
+IceDragonfruit
+LavaRoot
+Leaf
+LumpyBeet
+Marshrooms
+RedMushroom
+Refruit
+SulphurShelf
+Tangleweeds
+Thistle
+Thornstick
+Waterbloom
+Wierdshroom
+Windbloom
+WitchMushroom
+```
+
 If left unspecified, "Waterbloom" will be used as the default.
 
 ## `inventoryImage`
