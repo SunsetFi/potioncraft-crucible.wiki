@@ -162,6 +162,8 @@ This property controls the path that the ingredient will apply to the player's p
 This property uses the [SVG Path](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths) format, and supports the `H/h` (horizontal line), `V/v` (vertical line), `L/l` (line), and `C/c` (cubic bezier curve) commands.
 Paths can be easily created visually using vector art programs like Inkscape or Adobe Illustrator, or web tools like [SvgPathEditor](https://yqnn.github.io/svg-path-editor/).  Keep in mind the limited command set though, as these tools occasionally try to use other unsupported commands.
 
+Note that paths cannot start from anywhere other than the current potion bottle location, and they cannot teleport without leaving a trail.  Because of these limitations, the `M/m` move commands act as `L/l` line commands.
+
 The path command can take two forms:
 ```yaml
 # Path specified as text
@@ -193,3 +195,74 @@ This can be a color code in a `#rrggbb` hexadecimal format, or a map of `r`, `g`
 This specifies whether the ingredient makes the potion perform a "teleport" effect, as seen on the crystal ingredients in the base game.
 
 Teleportation effect ingredients will follow the path automatically and without coming into contact with any bones along the path.
+
+## `stackItems`
+
+This property takes an array of objects describing the items that appear when the player drags this ingredient out into the world.
+
+Each stack item has the following properties:
+
+### `sprite`
+
+A file path (relative to this mod's folder) of the sprite to render for this stack item.
+
+### `collision`
+
+SVG path data describing the shape of the hitbox for this item when the item collides against the world (shelves, tables, ground)
+
+This property uses the [SVG Path](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths) format, and supports the `M/m` (move) `H/h` (horizontal line), `V/v` (vertical line), and `L/l` (line) commands.
+Paths can be easily created visually using vector art programs like Inkscape or Adobe Illustrator, or web tools like [SvgPathEditor](https://yqnn.github.io/svg-path-editor/).  Keep in mind the limited command set though, as these tools occasionally try to use other unsupported commands.
+
+Note that collision currently only supports making the figure out of straight lines, so the `C/c` bezier curve commands do not function here.
+
+The value of this property can take two forms: A svg path string, or an object containing the path and scale data:
+
+```yml
+collision: "M 5,5 L2,3 L3,2"
+```
+
+or
+
+```yml
+collision:
+  data: "M 5,5 L2,3 L3,2"
+  scaleX: 0.5
+  scaleY: 0.5
+```
+
+### `selfCollision`
+
+SVG path data describing the collision of this item against other stack items, particularly when inside the mortar.
+
+In general, this collision shape should be smaller than the sprite, to allow the stack items to compress up when placed into the mortar and ground.
+
+Otherwise, this option has the same behavior characteristics as `collision` above.
+
+### `positionInStack`
+
+A vector describing the position of this item when the entire stack of items is being held by the player.  When making ingredients that contain multiple items, this is used to position each item relative to the mouse.
+
+It can take the form of a comma seperated string, or an object with x and y values:
+```yml
+positionInStack: 2,3
+```
+or
+```yml
+positionInStack:
+  x: 2
+  y: 3
+```
+
+### `angleInStack`
+
+The angle this item takes when the entire stack of items is being held by the player.
+
+This takes a number that represents the value in degrees.
+
+### `grindsInto`
+
+This takes an array of more stack items.  These items will replace the current item when the ingredient is ground in the morter.
+
+Note that you have the option of specifying one or more items.  Specifying one item is useful when setting up progressively ground sprites for a single item.  Specifying multiple items can be useful when making items that need to split or break into multiple fragments.
+
+This property is recursive, and each object in the array supports all stackItem properties.
