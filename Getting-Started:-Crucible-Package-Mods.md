@@ -1,5 +1,7 @@
 Crucible Package Mods allow you to customize PotionCraft using text based configuration files.  These mods can easily be edited and shared, and do not require any coding experience to make.
 
+# Creating a Crucible Package
+
 To make a Crucible Package Mod, create a folder with your mod's name inside `PotionCraft/crucible/mods`.  This folder will contain all your art assets, as well as the `package.yml` file describing your mod's features.
 
 ## Package.yml
