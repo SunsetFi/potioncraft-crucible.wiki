@@ -39,13 +39,13 @@ The dependencies section can be used to indicate that your mod requires a BepInE
 The dependencies key takes an array of dependency objects, each specifying a dependency.
 ```yml
 dependencies:
- - bepInExGUID: "net.RoboPhredDev.PotionCraft.Crucible.Ingredients"
+ - bepInExGUID: "RoboPhredDev.PotionCraft.Crucible.Ingredients"
 ```
 
 Currently, taking a dependency on another Crucible Package, and specifying required versions, is not supported.  These features will be added in the future.
 
 # Ingredients
-__Supplied by plugin: `net.RoboPhredDev.PotionCraft.Crucible.Ingredients`__
+__Supplied by plugin: `RoboPhredDev.PotionCraft.Crucible.Ingredients`__
 
 The `ingredients` property takes an array of [Ingredient Items](#ingredient_items)
 
@@ -273,7 +273,7 @@ If set to true, the stack items will behave as solid objects when being ground i
 
 ## `soldBy`
 
-Provided by `RoboPhredDev.PotionCraft.Crucible.NPCs`
+__Supplied by plugin: `RoboPhredDev.PotionCraft.Crucible.NPCs`__
 
 Specifies one or more npc traders to sell this ingredient.
 
