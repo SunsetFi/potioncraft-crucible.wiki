@@ -336,8 +336,9 @@ PotionCraft uses a complex template system to generate its npcs.  If you know th
 The minimum number of items this npc will stock.
 If the npc decides to stock the item (see `chanceToAppear`), then the number of items they will have will be between this and `maxCount`.
 
-### `maxCount` The maximum number of items this npc will stock.
+### `maxCount`
 
+The maximum number of items this npc will stock.
 If the npc decides to stock the item (see `chanceToAppear`), then the number of items they will have will be `minCount` and this.
 
 ### `chanceToAppear`
