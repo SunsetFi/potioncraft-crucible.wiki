@@ -152,7 +152,7 @@ For best results, this image should be trimmed so that the image is exactly as l
 If unspecified, the icon will be a red square.
 Note: For technical reasons, the icons of existing ingredients cannot be copied to new ingredients, so the icon of the ingredient specified by `inheritFrom` cannot be copied over.
 
-## `price`
+## `basePrice`
 The base price of this ingredient.  Merchants will use this to calculate the sell and buy price of the ingredient.
 
 If unspecified, the price of the ingredient specified by `inheritFrom` is used.
@@ -266,3 +266,80 @@ This takes an array of more stack items.  These items will replace the current i
 Note that you have the option of specifying one or more items.  Specifying one item is useful when setting up progressively ground sprites for a single item.  Specifying multiple items can be useful when making items that need to split or break into multiple fragments.
 
 This property is recursive, and each object in the array supports all stackItem properties.
+
+## `isStackItemSolid`
+
+If set to true, the stack items will behave as solid objects when being ground in the mortar.  Solid items must be crushed with some force, while non solid items smoothly grind as the pestle comes in contact with them.
+
+## `soldBy`
+
+Provided by `RoboPhredDev.PotionCraft.Crucible.NPCs`
+
+Specifies one or more npc traders to sell this ingredient.
+
+```yml
+soldBy:
+  - npcTemplateName: HerbalistNPC1
+    minCount: 2
+    maxCount: 4
+    chanceToAppear: 0.4
+  - npcTag:
+      - SellsOrganic
+    minCount: 2
+    maxCount: 4
+    chanceToAppear: 0.4
+```
+
+The npc to sell the ingredient can be specified in one of two ways: The npc template can be specified directly, or a 'npc tag' can be specified.  
+
+### NPC Tags
+
+NPC Tags are the recommended way to set up ingredient sales, as they allow your ingredient to be sold by npcs added by other mods, or any future npcs the game may add during development.  Each tag corresponds to an attribute an npc may have.  Crucible comes with several tags automatically applied to the base game npcs, and mods may define their own custom tags.
+
+The tags that Crucible configures by default are:
+```
+SellsHerbs
+SellsMushrooms
+SellsCrystals
+SellsAlchemyMachine
+SellsOrganic
+SellsInorganic
+SellsIngredients
+IsHerbalist
+IsMushroomer
+IsDwarfMiner
+IsAlchemist
+IsTravelingMerchant
+IsGroundhogDayNpc
+```
+
+For example, to make your ingredient be sold by the alchemist after the infinite repeating day has been reached, you can specify:
+```yml
+soldBy:
+  npcTag: 
+    - IsAlchemist
+    - IsGroundhogDayNpc
+```
+
+Or, if you want your ingredient to be sold by anyone who sells crystals:
+```yml
+soldBy:
+  npcTag: SellsCrystals
+```
+
+### NPC Templates
+
+PotionCraft uses a complex template system to generate its npcs.  If you know the name of the specific template of the npc trader you want to sell your ingredient, you can specify it with `npcTemplateName`.
+
+### `minCount`
+
+The minimum number of items this npc will stock.
+If the npc decides to stock the item (see `chanceToAppear`), then the number of items they will have will be between this and `maxCount`.
+
+### `maxCount` The maximum number of items this npc will stock.
+
+If the npc decides to stock the item (see `chanceToAppear`), then the number of items they will have will be `minCount` and this.
+
+### `chanceToAppear`
+
+The percent chance of this item appearing when the npc trader visits.  This is in a decimal form; 0.5 is 50%, 1 is 100%.
