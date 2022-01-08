@@ -279,7 +279,7 @@ Specifies one or more npc traders to sell this ingredient.
 
 ```yml
 soldBy:
-  - npcTemplateName: HerbalistNPC1
+  - npcTemplateName: "HerbalistNpc 1"
     minCount: 2
     maxCount: 4
     chanceToAppear: 0.4
