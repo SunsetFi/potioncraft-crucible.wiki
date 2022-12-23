@@ -26,3 +26,10 @@ Currently, Crucible provides the following features out of the box:
 ## Custom Ingredients
 
 __For a full reference of ingredient options, see [Reference: Ingredients](Crucible-Package-Reference#ingredient-items)__
+
+## Custom NPCs
+
+__For a full reference of customer options, see [Reference: Customers](Crucible-Package-Reference#customer-items)__
+
+__For a full reference of trader options, see [Reference: Traders](Crucible-Package-Reference#trader-items)__
+
