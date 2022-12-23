@@ -22,6 +22,7 @@ The features accessible from config mods depend on the modules installed to Cruc
 Currently, Crucible provides the following features out of the box:
 
 - [Custom Ingredients](#custom-ingredients)
+- [Custom NPCs](#custom-npc)
 
 ## Custom Ingredients
 
