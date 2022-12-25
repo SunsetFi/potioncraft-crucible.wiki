@@ -99,32 +99,60 @@ Note that this is an ingredient id, not a name.  The internal name of the ingred
 For base game ingredients, the following ids are available:
 ```
 BloodRuby
-BloodyRoot
-CliffFungus
-Crystal
-DryadMushroom
-EarthCrystal
+Bloodthorn
+Boombloom
+CloudCrystal
+Coldleaf
+DragonPepper
+DreamBeet
+DruidsRosemary
+DryadsSaddle
+EarthPyrite
+EvergreenFern
+FableBismuth
+Featherbloom
 Firebell
 FireCitrine
+Flameweed
+Fluffbloom
+FoggyParasol
 FrostSapphire
 GoblinMushroom
 Goldthorn
+Goodberry
+GraspingRoot
 GraveTruffle
-GreenMushroom
-GreyChanterelle
-IceDragonfruit
-LavaRoot
-Leaf
-LumpyBeet
-Marshrooms
-RedMushroom
-Refruit
+HairyBanana
+HealersHeather
+Icefruit
+KrakenMushroom
+Lavaroot
+LifeCrystal
+Lifeleaf
+LustMushroom
+MadMushroom
+Mageberry
+MagmaMorel
+Marshroom
+MossShroom
+Mudshroom
+PhantomSkirt
+PlagueStibnite
+Poopshroom
+RainbowCap
+ShadowChanterelle
+Spellbloom
+StinkMushroom
 SulphurShelf
-Tangleweeds
-Thistle
+Tangleweed
+Terraria
+TerrorBud
 Thornstick
+ThunderThistle
 Waterbloom
-Wierdshroom
+Watercap
+Weirdshroom
+Whirlweed
 Windbloom
 WitchMushroom
 ```
@@ -270,6 +298,10 @@ This property is recursive, and each object in the array supports all stackItem 
 ## `isStackItemSolid`
 
 If set to true, the stack items will behave as solid objects when being ground in the mortar.  Solid items must be crushed with some force, while non solid items smoothly grind as the pestle comes in contact with them.
+
+## `closenessRequirement`
+
+If set to a value greater than 0 this ingredient will only appear in trader's inventories once a certain closeness level has been reached with that trader.
 
 ## `soldBy`
 
