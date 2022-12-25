@@ -303,6 +303,8 @@ If set to true, the stack items will behave as solid objects when being ground i
 
 If set to a value greater than 0 this ingredient will only appear in trader's inventories once a certain closeness level has been reached with that trader.
 
+If left unspecified, a value of 0 will be used meaning this ingredient can show up at any level of closeness.
+
 ## `soldBy`
 
 __Supplied by plugin: `RoboPhredDev.PotionCraft.Crucible.NPCs`__
@@ -376,6 +378,12 @@ If the npc decides to stock the item (see `chanceToAppear`), then the number of 
 ### `chanceToAppear`
 
 The percent chance of this item appearing when the npc trader visits.  This is in a decimal form; 0.5 is 50%, 1 is 100%.
+
+### `closenessRequirement`
+
+If set to a value greater than 0 this ingredient will only appear in the traders' inventories which are specified by this soldBy node once a certain closeness level has been reached with that trader.
+
+If left unspecified, the default closenessRequirement for the ingredient will be used.
 
 # NPCs
 Supplied by plugin: RoboPhredDev.PotionCraft.Crucible.NPCs
