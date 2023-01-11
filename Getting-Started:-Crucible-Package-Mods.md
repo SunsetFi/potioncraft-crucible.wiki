@@ -23,6 +23,7 @@ Currently, Crucible provides the following features out of the box:
 
 - [Custom Ingredients](#custom-ingredients)
 - [Custom NPCs](#custom-npc)
+- [Custom Potion Bottles](#custom-potion-bottles)
 
 ## Custom Ingredients
 
@@ -33,4 +34,17 @@ __For a full reference of ingredient options, see [Reference: Ingredients](Cruci
 __For a full reference of customer options, see [Reference: Customers](Crucible-Package-Reference#customer-items)__
 
 __For a full reference of trader options, see [Reference: Traders](Crucible-Package-Reference#trader-items)__
+
+For example mods see [Example Mods](https://github.com/RoboPhred/potioncraft-crucible/tree/main/Crucible.NPCs/Examples)
+
+
+## Custom Potion Bottles
+
+__For a full reference of potion bottle options, see [Reference: Potion Bottles](Crucible-Package-Reference#potion-bottle-items)__
+
+__For a full reference of potion bottle icon options, see [Reference: Potion Bottle Icons](Crucible-Package-Reference#potion-bottle-icon-items)__
+
+__For a full reference of potion bottle sticker options, see [Reference: Potion Bottle Stickers](Crucible-Package-Reference#potion-bottle-sticker-items)__
+
+For example mods see [Example Mods](https://github.com/RoboPhred/potioncraft-crucible/tree/develop/Crucible.PotionBottles/Examples)
 
