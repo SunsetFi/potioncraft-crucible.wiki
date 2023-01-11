@@ -388,7 +388,7 @@ If left unspecified, the default closenessRequirement for the ingredient will be
 # NPCs
 Supplied by plugin: RoboPhredDev.PotionCraft.Crucible.NPCs
 
-The customers property takes an array of [Customer Items](https://github.com/AndrewFahlgren/potioncraft-crucible/wiki/Crucible-Package-Reference#customer_itmes) and the traders property takes an array of [Trader Items](https://github.com/AndrewFahlgren/potioncraft-crucible/wiki/Crucible-Package-Reference#npc_items)
+The customers property takes an array of [Customer Items](#customer-items) and the traders property takes an array of [Trader Items](#trader-items)
 
 ```
 customers:
@@ -812,7 +812,7 @@ This property takes an array of objects describing each optional potion requirem
 
 If left unspecified, optional requirements may still be generated depending on how generateRandomOptionalRequirements is set.
 
-For details on how to specify requirements see: [Quest Requirements](https://github.com/AndrewFahlgren/potioncraft-crucible/wiki/Crucible-Package-Reference#quest_requirements)
+For details on how to specify requirements see: [Quest Requirements](#quest_requirements)
 
 #### Quest Requirements
 Each requirement is specified using seperate fields. Some requirements will only require a single field to be specified and some may require two fields to be specified.
@@ -855,7 +855,7 @@ optionalRequirements:
 ```
 
 ##### ingredientNotAllowed
-If specified this property will specify a requirement that a potion not contain a specific ingredient. The value of this property should be set to a valid ingredient id. You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](https://github.com/RoboPhred/potioncraft-crucible/wiki/Crucible-Package-Reference#customer_itmes).
+If specified this property will specify a requirement that a potion not contain a specific ingredient. The value of this property should be set to a valid ingredient id. You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](#customer_itmes).
 
 Example:
 ```
@@ -864,7 +864,7 @@ optionalRequirements:
 ```
 
 ##### needAtleastOneIngredient
-If specified this property will specify a requirement that a potion contain at least one of a specific ingredient. The value of this property should be set to a valid ingredient id. You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](https://github.com/RoboPhred/potioncraft-crucible/wiki/Crucible-Package-Reference#customer_itmes).
+If specified this property will specify a requirement that a potion contain at least one of a specific ingredient. The value of this property should be set to a valid ingredient id. You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](#customer_itmes).
 
 Example:
 ```
@@ -873,7 +873,7 @@ optionalRequirements:
 ```
 
 ##### mainIngredient
-If specified this property will specify a requirement that at least half of the potion's ingredients are a specific ingredient. The value of this property should be set to a valid ingredient id. You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](https://github.com/RoboPhred/potioncraft-crucible/wiki/Crucible-Package-Reference#customer_itmes).
+If specified this property will specify a requirement that at least half of the potion's ingredients are a specific ingredient. The value of this property should be set to a valid ingredient id. You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](#customer_itmes).
 
 Example:
 ```
@@ -956,7 +956,7 @@ answerText:
 ##### nextNode
 *Optional*
 
-A collection of properties which specify a dialogue node. For a full description of the available properties see [dialogue](https://github.com/AndrewFahlgren/potioncraft-crucible/wiki/Crucible-Package-Reference#dialogue)
+A collection of properties which specify a dialogue node. For a full description of the available properties see [dialogue](#dialogue)
 
 If unspecified this answer will be treated as a back button, going back to the previous node unless isConversationEndAnswer or isBackToBeginningAnswer is specified.
 
@@ -1135,7 +1135,7 @@ A collection of objects which specify the items the trader will sell at each lev
 
 This is the in game name of the item to be sold. This can be the name of any inventory item which includes ingredients, salts, and tradable upgrades (i.e alchemy machine parts and recipe book pages).
 
-You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](https://github.com/RoboPhred/potioncraft-crucible/wiki/Crucible-Package-Reference#customer_itmes).
+You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](#customer_itmes).
 
 This is a full list of the other available inventory item names currently available.
 
@@ -1495,7 +1495,7 @@ This property takes an array of objects describing each mandatory potion require
 
 If left unspecified, mandatory requirements may still be generated depending on how generateRandomMandatoryRequirements is set.
 
-For details on how to specify requirements see: [Quest Requirements](https://github.com/AndrewFahlgren/potioncraft-crucible/wiki/Crucible-Package-Reference#quest_requirements)
+For details on how to specify requirements see: [Quest Requirements](#quest_requirements)
 
 
 #### optionalRequirements
@@ -1503,7 +1503,7 @@ This property takes an array of objects describing each optional potion requirem
 
 If left unspecified, optional requirements may still be generated depending on how generateRandomOptionalRequirements is set.
 
-For details on how to specify requirements see: [Quest Requirements](https://github.com/AndrewFahlgren/potioncraft-crucible/wiki/Crucible-Package-Reference#quest_requirements)
+For details on how to specify requirements see: [Quest Requirements](#quest_requirements)
 
 #### Quest Requirements
 Each requirement is specified using seperate fields. Some requirements will only require a single field to be specified and some may require two fields to be specified.
@@ -1546,7 +1546,7 @@ optionalRequirements:
 ```
 
 ##### ingredientNotAllowed
-If specified this property will specify a requirement that a potion not contain a specific ingredient. The value of this property should be set to a valid ingredient id. You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](https://github.com/RoboPhred/potioncraft-crucible/wiki/Crucible-Package-Reference#customer_itmes).
+If specified this property will specify a requirement that a potion not contain a specific ingredient. The value of this property should be set to a valid ingredient id. You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](#customer_itmes).
 
 Example:
 ```
@@ -1555,7 +1555,7 @@ optionalRequirements:
 ```
 
 ##### needAtleastOneIngredient
-If specified this property will specify a requirement that a potion contain at least one of a specific ingredient. The value of this property should be set to a valid ingredient id. You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](https://github.com/RoboPhred/potioncraft-crucible/wiki/Crucible-Package-Reference#customer_itmes).
+If specified this property will specify a requirement that a potion contain at least one of a specific ingredient. The value of this property should be set to a valid ingredient id. You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](#customer_itmes).
 
 Example:
 ```
@@ -1564,7 +1564,7 @@ optionalRequirements:
 ```
 
 ##### mainIngredient
-If specified this property will specify a requirement that at least half of the potion's ingredients are a specific ingredient. The value of this property should be set to a valid ingredient id. You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](https://github.com/RoboPhred/potioncraft-crucible/wiki/Crucible-Package-Reference#customer_itmes).
+If specified this property will specify a requirement that at least half of the potion's ingredients are a specific ingredient. The value of this property should be set to a valid ingredient id. You can find a full list of valid ingredient ids (and how to reference mod ingredient ids) [here](#customer_itmes).
 
 Example:
 ```
@@ -1648,7 +1648,7 @@ answerText:
 ##### nextNode
 *Optional*
 
-A collection of properties which specify a dialogue node. For a full description of the available properties see [dialogue](https://github.com/AndrewFahlgren/potioncraft-crucible/wiki/Crucible-Package-Reference#dialogue)
+A collection of properties which specify a dialogue node. For a full description of the available properties see [dialogue](#dialogue)
 
 If unspecified this answer will be treated as a back button, going back to the previous node unless isConversationEndAnswer or isBackToBeginningAnswer is specified.
 
@@ -1669,3 +1669,205 @@ This is a property specifying whether or not this answer node will work as a bac
 Setting this to true will treat this answer as a back to beginning node meaning when this answer is selected the player will be returned to initial dialogue node.
 
 If left unspecified, the value will be set to false.
+
+# Potion Bottles
+__Supplied by plugin: `RoboPhredDev.PotionCraft.Crucible.PotionBottles`__
+
+The `potionBottles` property takes an array of [Potion Bottle Items](#potion-bottle-items).
+The `potionBottleStickers` property takes an array of [Potion Bottle Sticker Items](#potion-bottle-sticker-items)
+The `potionBottleIcons` property takes an array of [Potion Bottle Icon Items](#potion-bottle-icon-items)
+
+```
+potionBottles:
+ - id: my_potion_bottle
+   # ...potion bottle properties
+potionBottleStickers:
+ - id: my_sticker
+   # ...sticker properties
+potionBottleIcons:
+ - id: my_icon
+   # ...icon properties
+```
+
+# Potion Bottle Items
+
+A potion bottle item defines a custom potion bottle to add to the game.
+
+All properties are supplied by the `net.RoboPhredDev.PotionCraft.Crucible.PotionBottles` plugin unless otherwise noted.
+
+## `id`
+*required*
+
+Specifies the internal name this potion bottle will go by.  It can be used by other mods to reference your potion bottle.
+
+## `bottleIcon`
+
+The potion bottle icon sprite which will be shown in the potion bottle list when customizing a potion. This should be the name of a png file inside your mod folder.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `bottleForeground`
+
+The potion bottle foreground sprite. This should be the name of a png file inside your mod folder.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `bottleScratches`
+
+The potion bottle scratches sprite. This should be the name of a png file inside your mod folder.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `bottleShadows`
+
+The potion bottle shadows sprite. This should be the name of a png file inside your mod folder.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `bottleCork`
+
+The potion bottle cork sprite. This should be the name of a png file inside your mod folder.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `bottleMask`
+
+The potion bottle mask sprite. This should be the name of a png file inside your mod folder. The png should have a black background and a transparent cuttout representing the shape of your potion bottle. This sprite is used to mask labels and icons applied to the potion bottle.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning no icons or labels will be shown for this potion bottle.
+
+## `liquidMain`
+
+The potion bottle main liquid sprite. This should be the name of a png file inside your mod folder. This sprite will make up the default liquid background for your potion bottle when only a single effect (or no effect) has been added.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `liquid2Of2`
+
+The potion bottle liquid2Of2 sprite. This should be the name of a png file inside your mod folder. This sprite will make up the liquid background of the second effect for potions with only two effects.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `liquid1Of3`
+
+The potion bottle liquid1Of3 sprite. This should be the name of a png file inside your mod folder. This sprite will make up the liquid background of the first effect for potions with three effects.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `liquid3Of3`
+
+The potion bottle liquid3Of3 sprite. This should be the name of a png file inside your mod folder. This sprite will make up the liquid background of the third effect for potions with three effects.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `liquid1Of4`
+
+The potion bottle liquid1Of4 sprite. This should be the name of a png file inside your mod folder. This sprite will make up the liquid background of the first effect for potions with four effects.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `liquid3Of4`
+
+The potion bottle liquid3Of4 sprite. This should be the name of a png file inside your mod folder. This sprite will make up the liquid background of the third effect for potions with four effects.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `liquid4Of4`
+
+The potion bottle liquid4Of4 sprite. This should be the name of a png file inside your mod folder. This sprite will make up the liquid background of the fourth effect for potions with four effects.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `liquid1Of5`
+
+The potion bottle liquid1Of5 sprite. This should be the name of a png file inside your mod folder. This sprite will make up the liquid background of the first effect for potions with five effects.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `liquid2Of5`
+
+The potion bottle liquid2Of5 sprite. This should be the name of a png file inside your mod folder. This sprite will make up the liquid background of the second effect for potions with five effects.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `liquid4Of5`
+
+The potion bottle liquid4Of5 sprite. This should be the name of a png file inside your mod folder. This sprite will make up the liquid background of the fourth effect for potions with five effects.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `liquid5Of5`
+
+The potion bottle liquid5Of5 sprite. This should be the name of a png file inside your mod folder. This sprite will make up the liquid background of the firth effect for potions with five effects.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `bottleCollision`
+
+SVG path data describing the shape of the hitbox for this item when the item collides against the world (shelves, tables, ground)
+
+This property uses the [SVG Path](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths) format, and supports the `M/m` (move) `H/h` (horizontal line), `V/v` (vertical line), and `L/l` (line) commands.
+Paths can be easily created visually using vector art programs like Inkscape or Adobe Illustrator, or web tools like [SvgPathEditor](https://yqnn.github.io/svg-path-editor/).  Keep in mind the limited command set though, as these tools occasionally try to use other unsupported commands.
+
+Note that collision currently only supports making the figure out of straight lines, so the `C/c` bezier curve commands do not function here.
+
+The value of this property can take two forms: A svg path string, or an object containing the path and scale data:
+
+```yml
+bottleCollision: "M 5,5 L2,3 L3,2"
+```
+
+or
+
+```yml
+bottleCollision:
+  data: "M 5,5 L2,3 L3,2"
+  scaleX: 0.5
+  scaleY: 0.5
+  ```
+
+# Potion Bottle Sticker Items
+
+A potion bottle sticker item defines a custom potion bottle sticker to add to the game.
+
+All properties are supplied by the `net.RoboPhredDev.PotionCraft.Crucible.PotionBottles` plugin unless otherwise noted.
+
+## `id`
+*required*
+
+Specifies the internal name this sticker will go by.  It can be used by other mods to reference your sticker.
+
+## `foreground`
+
+The sticker foreground sprite. This should be the name of a png file inside your mod folder.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `background`
+
+The sticker background sprite. This should be the name of a png file inside your mod folder.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+## `menuIcon`
+
+The sticker icon sprite which will be shown in the sticker list when customizing a potion. This should be the name of a png file inside your mod folder.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
+
+# Potion Bottle Icon Items
+
+A potion bottle icon item defines a custom potion bottle icon to add to the game.
+
+All properties are supplied by the `net.RoboPhredDev.PotionCraft.Crucible.PotionBottles` plugin unless otherwise noted.
+
+## `id`
+*required*
+
+Specifies the internal name this icon will go by.  It can be used by other mods to reference your sticker.
+
+## `icon`
+
+The icon sprite which will be shown in the icon list when customizing a potion. This should be the name of a png file inside your mod folder.
+
+If unspecified, this sprite will be replaced with a blank sprite meaning nothing will be shown for this sprite.
