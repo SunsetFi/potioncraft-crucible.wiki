@@ -15,7 +15,7 @@ Here is an example maifest.json file:
   "website_url": "https://github.com/RoboPhred/potioncraft-crucible",
   "description": "A short description of the mod to be shown next to the icon in the mod list.",
   "dependencies": [
-    "Crucible-Crucible_Modding_Framework-1.0.0"
+    "Crucible-Crucible_Modding_Framework-1.0.1"
   ]
 }
 ```
@@ -44,6 +44,8 @@ A short description of the mod, shown on the mod list. Max 250 characters.
 ### dependencies
 
 A json array which should contain the dependency string for Crucible. This should always look like `Crucible-Crucible_Modding_Framework-X.X.X` where `X.X.X` is the latest Crucible version on Thunderstore. See the above manifest example to see exactly how this array should be formatted.
+
+You can always find the latest dependency string by going to the [Crucible Modding Framework Thunderstore Page](https://potion-craft.thunderstore.io/package/Crucible/Crucible_Modding_Framework/) and copying the Dependency string in the header.
 
 ## README.md
 
