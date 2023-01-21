@@ -1,4 +1,4 @@
-Crucible package mods can use Thunderstore to make installation easy. This is done by specifying Crucible as a dependency.
+Crucible package mods can use Thunderstore to make installation easy. If Crucible is added a dependency to your mod then Crucible will be automatically downloaded when someone goes to download your mod from Thunderstore.
 
 # Thunderstore package files
 
