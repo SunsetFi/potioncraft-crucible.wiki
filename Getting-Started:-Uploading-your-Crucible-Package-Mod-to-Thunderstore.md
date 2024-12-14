@@ -15,7 +15,7 @@ Here is an example maifest.json file:
   "website_url": "https://github.com/RoboPhred/potioncraft-crucible",
   "description": "A short description of the mod to be shown next to the icon in the mod list.",
   "dependencies": [
-    "Crucible-Crucible_Modding_Framework-1.0.1"
+    "Crucible-Crucible_Modding_Framework-2.0.0"
   ]
 }
 ```
